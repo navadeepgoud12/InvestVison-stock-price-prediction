@@ -1,0 +1,32 @@
+Service Provider
+
+Login,
+Browse Datasets and Train & Test Data Sets, 
+View Trained and Tested Accuracy in Bar Chart, 
+View Trained and Tested Accuracy Results, 
+View Prediction Of Investor Sentiment Type, 
+View Prediction Of Investor Sentiment Type Ratio, 
+Download Predicted Data Sets, 
+View Prediction Of Investor Sentiment Type Ratio Results, 
+View All Remote Users.
+
+
+
+Remote User
+
+
+REGISTER AND LOGIN,
+PREDICT INVESTOR SENTIMENT TYPE,
+VIEW YOUR PROFILE. 
+
+
+Members
+
+
+Investor_Age,	
+Investor_Gender,	
+PDate,	
+Stock_Text,	
+Stock_Name,	
+Company_Name,
+Prediction.
